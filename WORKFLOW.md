@@ -504,3 +504,19 @@ terraform destroy       # Delete everything
 ---
 
 **Questions or issues?** Review the troubleshooting section or check [Terraform documentation](https://www.terraform.io/docs).
+
+## Practice issue #1 · Review before deploying
+
+Use [the practice issue](https://github.com/bookseal/azure_infra/issues/1) to
+learn the review cycle without provisioning a VM or incurring Azure costs.
+
+1. Read its goal and completion checklist with
+   `gh issue view 1 -R bookseal/azure_infra`.
+2. Compare the proposed checklist on the linked pull request with that goal.
+   Check that the only change is this guide. No Terraform plan is needed.
+3. Request changes if the exercise needs more detail. When you accept it,
+   close the issue as completed on GitHub and check its closed status with
+   `gh issue view 1 -R bookseal/azure_infra --json state,closedAt`.
+
+Review and closure are separate actions. Opening a draft leaves the exercise
+available for the learner to finish.
